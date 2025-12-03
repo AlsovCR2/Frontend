@@ -1,0 +1,40 @@
+.date-display {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	font-family: Arial, sans-serif;
+	border: 1px solid #ddd;
+	border-radius: 8px;
+	padding: 10px;
+	background-color: #f9f9f9;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+	width: 120px;
+	margin: 0 auto;
+}
+
+.date-display-weekday {
+	font-size: 14px;
+	color: #888;
+}
+
+.date-display-date {
+	display: flex;
+	align-items: baseline;
+}
+
+.date-display-day {
+	font-size: 32px;
+	font-weight: bold;
+	margin-right: 5px;
+}
+
+.date-display-month {
+	font-size: 18px;
+	text-transform: uppercase;
+	margin-right: 5px;
+}
+
+.date-display-year {
+	font-size: 14px;
+	color: #888;
+}
